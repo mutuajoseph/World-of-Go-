@@ -1,0 +1,16 @@
+# Binaries
+ai-cap
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build directories
+bin/
+
+# Editor/OS junk
+.DS_Store
+.idea/
+.vscode/ 
+.qodo/
